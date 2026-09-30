@@ -60,7 +60,7 @@ PaperMod's core. The prefixes encode the layering:
 
 ## Adding a new standalone page
 
-Standalone pages (`/about`, `/applications`, `/speaking`) are hand-built HTML in
+Standalone pages (`/about`, `/projects`, `/speaking`) are hand-built HTML in
 a `rawhtml` shortcode, styled from a dedicated `page-*.css`. Follow that pattern.
 
 **1. Front matter** — `hideTitle` suppresses PaperMod's stock post header so the
@@ -133,7 +133,7 @@ Verify with computed styles rather than by eye — a 4px radius where you wanted
   mark, favicons, cover treatments — **never** a page background or gradient.
 - **Hairlines, not boxes.** A "card" in a list is an entry with a bottom
   `--border-hairline` that washes `--bd-accent-softer` on hover. No border box,
-  no elevation. App cards on `/applications` are the one sanctioned surface.
+  no elevation. Project cards on `/projects` are the one sanctioned surface.
 - **Shadows are rare.** Only the round About photo, the medal bars, app icons and
   screenshots. All chrome is shadowless.
 - **One entrance.** `bdFadeUp` — 16px rise, `--dur-enter`, staggered ~0.1s down a

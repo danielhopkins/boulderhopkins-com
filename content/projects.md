@@ -1,8 +1,10 @@
 ---
-title: "Applications"
+title: "Projects"
 layout: "single"
-url: /applications/
-summary: "Applications and tools by Dan Hopkins"
+url: /projects/
+aliases:
+  - /applications/
+summary: "Projects, apps and tools by Dan Hopkins"
 ShowReadingTime: false
 ShowBreadCrumbs: false
 ShowPostNavLinks: false
@@ -14,11 +16,41 @@ hideTitle: true
 {{< rawhtml >}}
 <div class="apps">
   <div class="apps__header">
-    <h1 class="apps__title">Applications</h1>
-    <p class="apps__subtitle">Open-source tools and apps I've built</p>
+    <h1 class="apps__title">Projects</h1>
+    <p class="apps__subtitle">Sites, apps and tools I've built</p>
   </div>
 
   <div class="apps__grid">
+
+    <div class="apps__card">
+      <img class="apps__icon" src="/images/politics-icon.png" alt="Boulder Politics icon">
+      <div class="apps__info">
+        <h2 class="apps__name">Boulder Politics</h2>
+        <p class="apps__platform">Web &middot; Weekly Newsletter</p>
+        <p class="apps__desc">
+          A plain record of what Boulder's elected bodies actually do: the BVSD Board of Education, Boulder City Council, and the Boulder County Commissioners. Every meeting gets a page with the agenda, the recorded votes, and Watch, Listen and Transcript buttons. Topics like school closures and housing are tracked across all three bodies, so you can see where a conversation is heating up. A weekly run pulls agendas, minutes and captions, has Claude read each transcript for votes and topic mentions, then drafts a Sunday update. Votes taken from a transcript are marked unofficial until the minutes confirm them.
+        </p>
+        <div class="apps__tags">
+          <span class="apps__tag">Astro</span>
+          <span class="apps__tag">TypeScript</span>
+          <span class="apps__tag">Claude</span>
+          <span class="apps__tag">Vercel</span>
+        </div>
+        <div class="apps__links">
+          <a class="apps__link" href="https://politics.boulderhopkins.com" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zm5 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7z"/></svg>
+            Visit the site
+          </a>
+          <a class="apps__link" href="https://politics.boulderhopkins.com/newsletter" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            Weekly newsletter
+          </a>
+        </div>
+      </div>
+      <div class="apps__screenshot-wrap">
+        <img class="apps__screenshot apps__screenshot--wide" src="/images/politics-home.jpg" alt="Boulder Politics home page showing the weekly update on the BVSD school closure vote and the hot topics sidebar">
+      </div>
+    </div>
 
     <div class="apps__card">
       <img class="apps__icon" src="/images/apple-tools-icon.png" alt="apple-tools icon">

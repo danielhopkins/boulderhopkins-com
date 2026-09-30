@@ -1,6 +1,6 @@
 /* ============================================================
-   /applications/ — the showcase grid of app cards.
-   Markup lives in content/applications.md.
+   /projects/ — the showcase grid of project cards.
+   Markup lives in content/projects.md.
 
    Named `page-` so Hugo's sorted concat puts it after
    editorial.css. These blocks render inside .post-content, and
@@ -236,6 +236,12 @@
   filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.45));
 }
 
+/* Browser captures of a website: span the card instead of sitting at
+   phone-shot width. Keeps the base border, radius and shadow. */
+.apps img.apps__screenshot--wide {
+  width: 100%;
+}
+
 /* ---- Entrance ----------------------------------------------- */
 
 @media (prefers-reduced-motion: no-preference) {
@@ -267,4 +273,5 @@
      so a bare .apps__screenshot would lose to the base rule above. */
   .apps img.apps__screenshot { width: 220px; }
   .apps img.apps__screenshot--alpha { width: 180px; }
+  .apps img.apps__screenshot--wide { width: 100%; }
 }

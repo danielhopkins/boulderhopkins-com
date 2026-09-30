@@ -64,9 +64,9 @@ menu:
       name: Tags
       url: /tags/
       weight: 20
-    - identifier: applications
-      name: Applications
-      url: /applications/
+    - identifier: projects
+      name: Projects
+      url: /projects/
       weight: 25
     - identifier: speaking
       name: Speaking
