@@ -97,6 +97,7 @@ hideTitle: true
     <span class="about__tag">Skiing with My Amazing Wife</span>
     <a class="about__tag" href="https://github.com/danielhopkins/forscore-cli" target="_blank" rel="noopener noreferrer">Piano</a>
     <a class="about__tag" href="https://copta.org/board-of-directors/" target="_blank" rel="noopener noreferrer">Public Education</a>
+    <a class="about__tag" href="https://politics.boulderhopkins.com" target="_blank" rel="noopener noreferrer">Boulder Politics</a>
   </div>
 
   <p class="about__section-label">Connect</p>
