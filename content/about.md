@@ -19,19 +19,39 @@ hideTitle: true
 
   <h1 class="about__name">Dan Hopkins</h1>
 
-  <p class="about__role">CTO / VP Engineering · Ex-<a href="https://www.splunk.com">Splunk</a> · Founding-era <a href="https://victorops.com">VictorOps</a> · Security &amp; Dev Tools</p>
+  <p class="about__role">Director, Engineering at <a href="https://www.huntress.com">Huntress</a> · Ex-<a href="https://www.stackhawk.com">StackHawk</a> · Ex-<a href="https://www.splunk.com">Splunk</a> · Founding-era <a href="https://victorops.com">VictorOps</a> · Security &amp; Dev Tools</p>
   <p class="about__location">Boulder, Colorado</p>
 
   <hr class="about__divider">
 
   <p class="about__section-label">Summary</p>
   <div class="about__summary">
-    <p>Three engineering orgs, three different stages. Joined <strong>VictorOps</strong> as a founding-era engineer and took ARR from $0 → $10M through the Splunk acquisition, then stayed at Splunk to grow on-call from $10M → $20M and lead within a 350-person engineering team. Most recently led <strong>StackHawk</strong> from $1M → $5M ARR with a small 10-person team, landing Coca-Cola, McDonald's, and ITV.</p>
+    <p>Four engineering orgs, four different stages. Joined <strong>VictorOps</strong> as a founding-era engineer and took ARR from $0 → $10M through the Splunk acquisition, then stayed at Splunk to grow on-call from $10M → $20M and lead within a 350-person engineering team. Led <strong>StackHawk</strong> from $1M → $5M ARR with a small 10-person team, landing Coca-Cola, McDonald's, and ITV. Now I lead the Core Platform teams at <strong>Huntress</strong>, and I'm a technical advisor to <strong>Inevitable</strong>, an end-of-life planning app.</p>
     <p>I build small teams that out-ship larger ones. At StackHawk we roughly doubled engineering output (~500 → ~1,000 PRs/quarter, same headcount) by standardizing on Claude Code and rebuilding the SDLC around it. One of the earliest serious bets on AI-native engineering I've seen in production.</p>
   </div>
 
   <p class="about__section-label">Experience</p>
   <div class="about__experience">
+    <div class="about__exp-item">
+      <img class="about__exp-logo" src="/images/logos/huntress.png" alt="Huntress logo">
+      <div class="about__exp-details">
+        <p class="about__exp-title">Director, Engineering</p>
+        <p class="about__exp-company">Huntress</p>
+        <p class="about__exp-date">Nov 2026 – Present</p>
+        <span class="about__medal-bar about__medal-bar--huntress" aria-hidden="true"></span>
+        <p class="about__exp-desc">Leading the Core Platform teams behind Huntress's managed EDR, ITDR, and SIEM.</p>
+      </div>
+    </div>
+    <div class="about__exp-item">
+      <img class="about__exp-logo" src="/images/logos/inevitable.png" alt="Inevitable logo">
+      <div class="about__exp-details">
+        <p class="about__exp-title">Technical Advisor</p>
+        <p class="about__exp-company">Inevitable</p>
+        <p class="about__exp-date">Jul 2026 – Present</p>
+        <span class="about__medal-bar about__medal-bar--inevitable" aria-hidden="true"></span>
+        <p class="about__exp-desc">End-of-life planning app for iOS, Android, and web. Built the guided prompt flow, plan sharing, and native sign-in, and took the app into beta.</p>
+      </div>
+    </div>
     <div class="about__exp-item">
       <img class="about__exp-logo" src="/images/logos/stackhawk.png" alt="StackHawk logo">
       <div class="about__exp-details">

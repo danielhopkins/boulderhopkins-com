@@ -229,6 +229,12 @@
   border: var(--border-medal);
 }
 
+.about__medal-bar--huntress {
+  background: linear-gradient(to right, #1FBFCC 0 33%, #262728 33% 66%, #1FBFCC 66% 100%);
+}
+.about__medal-bar--inevitable {
+  background: linear-gradient(to right, #FFE01C 0 33%, #021924 33% 66%, #FFE01C 66% 100%);
+}
 .about__medal-bar--stackhawk {
   background: linear-gradient(to right, #00C0C0 0 33%, #2C4D5C 33% 66%, #00C0C0 66% 100%);
 }
